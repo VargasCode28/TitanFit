@@ -23,18 +23,41 @@
 # misc
 .DS_Store
 *.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+**/id_rsa
+**/id_ed25519
+**/id_ecdsa
+**/id_dsa
 
 # debug
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# local environment files and secrets
 .env*
+!.env.example
+!.env.*.example
+/.env.local
 
 # vercel
 .vercel
+
+# local database files and backups (keep server/schema.sql)
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+*.sql.gz
 
 # typescript
 *.tsbuildinfo

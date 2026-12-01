@@ -40,5 +40,16 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 
 
-// later I need to create the database relational how postgreSQL  + Supabase in the cloud 
+
+// later I need to create the database relational how postgreSQL  + Supabase in the cloud
+
+
+
+
+
+
+
+
+
+
 
